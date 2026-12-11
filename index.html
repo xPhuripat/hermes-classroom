@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Classroom Sync</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height:1.7;
+         background:#0d1117; color:#e6edf3; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color:#8b949e; margin:0 0 32px; }
+  h2 { font-size: 1.05rem; margin: 32px 0 8px; color:#e6edf3; }
+  p, li { color:#c9d1d9; }
+  a { color:#58a6ff; }
+  code { background:#161b22; padding:2px 6px; border-radius:4px; font-size:.9em; }
+  footer { margin-top:48px; border-top:1px solid #30363d; padding-top:16px; color:#8b949e; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hermes Classroom Sync</h1>
+  <p class="sub">ส่วนตัว · ผู้ใช้คนเดียว · ไม่ใช่บริการสาธารณะ</p>
+
+  <p><strong>Hermes Classroom Sync</strong> เป็นเครื่องมือส่วนบุคคลที่ทำงานบนเครื่องคอมพิวเตอร์ของผู้พัฒนาเอง
+  ใช้เชื่อมต่อ Google Classroom API เพื่ออ่านรายชื่องาน คะแนน และกำหนดส่งของ
+  <em>บัญชีผู้ใช้ของผู้พัฒนาเองเท่านั้น</em> แล้วสรุปเป็นไฟล์เดดไลน์ในเครื่อง</p>
+
+  <h2>วัตถุประสงค์</h2>
+  <ul>
+    <li>ดึงรายการงานและกำหนดส่งจาก Google Classroom ของบัญชีตัวเอง</li>
+    <li>สรุปงานที่ยังไม่ส่งลงไฟล์บนเครื่องผู้ใช้</li>
+    <li>ไม่มีการเผยแพร่ แชร์ ขาย หรือให้บริการแก่บุคคลที่สาม</li>
+  </ul>
+
+  <h2>สิทธิ์ที่ขอ (read-only)</h2>
+  <ul>
+    <li><code>classroom.courses.readonly</code> — ดูรายวิชา</li>
+    <li><code>classroom.coursework.*.readonly</code> — ดูกิจกรรม/งาน</li>
+    <li><code>classroom.student-submissions.me.readonly</code> — ดูสถานะการส่งงานของตัวเอง</li>
+    <li><code>classroom.announcements.readonly</code> — ดูประกาศในรายวิชา</li>
+  </ul>
+  <p>สิทธิ์ทั้งหมดเป็นแบบอ่านอย่างเดียว แอปไม่สามารถแก้ไข ส่งงาน หรือลบข้อมูลใด ๆ ใน Classroom ได้</p>
+
+  <h2>ความเป็นส่วนตัว</h2>
+  <p>ดูรายละเอียดได้ที่ <a href="./privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+
+  <footer>
+    ติดต่อ: meepooh.phuripat@gmail.com · อัปเดตล่าสุด 11 ธันวาคม 2026
+  </footer>
+</main>
+</body>
+</html>
